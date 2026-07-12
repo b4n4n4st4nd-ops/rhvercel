@@ -1,4 +1,4 @@
-# Migration — ryanhambleton-space
+# Migration â€” ryanhambleton-space
 
 ## Known current state
 
@@ -7,10 +7,10 @@
   - Next.js 16 + React 19 + TypeScript + Tailwind v4
   - Clean Git history (10 commits); working tree clean at migration time
   - Local `origin` previously pointed at placeholder `YOUR-USERNAME` (not used for push)
-- **GitHub `b4n4n4st4nd-ops/ryanhambleton-space`:** single Vercel “Initial commit” stub — **unrelated history**, much smaller tree
+- **GitHub `b4n4n4st4nd-ops/ryanhambleton-space`:** single Vercel â€œInitial commitâ€ stub â€” **unrelated history**, much smaller tree
 - **Canonical local path:** `C:\Users\rhamb\Drive\RyGuy Studio\01_Development\Projects\ryanhambleton-space`
 - **Branch:** `migrate/import-cursor-working-tree`
-- **Domain:** `ryanhambleton.space` (production — do not modify DNS/Vercel from this migration)
+- **Domain:** `ryanhambleton.space` (production â€” do not modify DNS/Vercel from this migration)
 - **Vercel homepage URL observed:** `https://rhvercel.vercel.app` (read-only observation)
 
 ## Candidates
@@ -18,7 +18,7 @@
 | Path | Relevance | Verdict |
 |------|-----------|---------|
 | `Drive\Cursor\ryanhambleton-space` | Full site + useful Git history | **Authoritative** |
-| GitHub `main` (Vercel stub) | Public repo exists; 1 commit; missing most site content vs local | Conflicting remote tip — do **not** treat as working source |
+| GitHub `main` (Vercel stub) | Public repo exists; 1 commit; missing most site content vs local | Conflicting remote tip â€” do **not** treat as working source |
 | `Projects\ryanhambleton-space` placeholder | Bootstrap `CLONE_PENDING` only | Destination |
 
 **Conflict handling:** Two divergent Git histories (no merge-base). Migration preserves **local Cursor history** on a new branch and opens a **draft PR** into stub `main`. No force-push to `main`. No deploy.
@@ -26,7 +26,7 @@
 ## Procedure
 
 1. Inventory local + GitHub (read-only)
-2. Clone Cursor repo → Projects path (copy; original untouched)
+2. Clone Cursor repo â†’ Projects path (copy; original untouched)
 3. Exclude/remove `node_modules`, `.next`, `.env.local` from working copy
 4. Set `origin` to `b4n4n4st4nd-ops/ryanhambleton-space`
 5. Branch `migrate/import-cursor-working-tree`
@@ -68,6 +68,6 @@
 - [x] Authoritative source identified despite remote conflict
 - [x] History-preserving clone in canonical path
 - [x] Lint + build pass
-- [ ] Draft PR opened
+- [x] Draft PR opened
 - [x] Original Cursor tree untouched
 - [x] No production/Vercel changes
