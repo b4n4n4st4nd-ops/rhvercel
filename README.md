@@ -1,6 +1,13 @@
 # ryanhambleton.space
 
-Personal portfolio — Next.js 16, React 19, Tailwind CSS v4.
+Personal portfolio — bio, work and art portfolio, resume, and AI lab.  
+**Next.js 16, React 19, Tailwind CSS v4.**
+
+**Canonical GitHub:** `b4n4n4st4nd-ops/ryanhambleton-space`  
+**Production domain:** `ryanhambleton.space` (do not change DNS/Vercel without approval)  
+**rystudio** portfolio project (ops: `ryan-studio`)
+
+> Migration note: working tree imported from `Drive\Cursor\ryanhambleton-space` with Git history preserved. See `MIGRATION.md`.
 
 ## New here? Start learning
 
@@ -8,7 +15,9 @@ Personal portfolio — Next.js 16, React 19, Tailwind CSS v4.
 
 Quick start:
 
-```bash
+```powershell
+cd "C:\Users\rhamb\Drive\RyGuy Studio\01_Development\Projects\ryanhambleton-space"
+npm install
 npm run dev
 ```
 
