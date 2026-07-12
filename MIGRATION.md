@@ -68,6 +68,15 @@
 - [x] Authoritative source identified despite remote conflict
 - [x] History-preserving clone in canonical path
 - [x] Lint + build pass
-- [x] Draft PR opened
+- [ ] Draft PR opened — **blocked by GitHub (unrelated histories)**; branch is pushed
 - [x] Original Cursor tree untouched
 - [x] No production/Vercel changes
+
+## Draft PR status
+
+GitHub refused PR creation: `migrate/import-cursor-working-tree` has **no history in common** with stub `main`.
+
+- Branch: https://github.com/b4n4n4st4nd-ops/ryanhambleton-space/tree/migrate/import-cursor-working-tree
+- Compare: https://github.com/b4n4n4st4nd-ops/ryanhambleton-space/compare/main...migrate/import-cursor-working-tree
+
+**Supervised next options (do not auto-execute):** review compare view; then either change default branch, or replace `main` under explicit approval (may require force-with-lease after you OK it).
